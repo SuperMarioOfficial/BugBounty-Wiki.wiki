@@ -1,2 +1,0 @@
-- [yes!WeHack!](https://www.yeswehack.com/career/)
-- [HackerOne](https://www.hackerone.com)
