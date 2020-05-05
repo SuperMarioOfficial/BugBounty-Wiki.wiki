@@ -1,0 +1,5 @@
+|Name of the tutorial |Description| Link |
+|---------------------|-------------|------|
+|Hacker 101|Hacker101 is a free class for web security. Whether you're a programmer with an interest in bug bounties or a seasoned security professional, Hacker101 has something to teach you.|https://www.hacker101.com/|
+|Hacks explain|Hack real, vulnerable web applications to learn how security exploits work. |https://www.hacksplaining.com/|
+|Portswigger Accademy|Free, online web security training from the creators of Burp Suite|https://portswigger.net/web-security|
