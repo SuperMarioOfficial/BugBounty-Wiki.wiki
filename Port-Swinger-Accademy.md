@@ -1,1 +1,0 @@
-[PortSwinger Accademy](https://portswigger.net/web-security)
