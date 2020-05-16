@@ -4,6 +4,7 @@
 |Hacks explain|Hack real, vulnerable web applications to learn how security exploits work. |https://www.hacksplaining.com/|
 |Portswigger Accademy|Free, online web security training from the creators of Burp Suite|https://portswigger.net/web-security|
 |Bugcrowd|Webminars| https://www.bugcrowd.com/resources/webinars/recon-discovery/ , [Youtube channel](https://www.youtube.com/channel/UCo1NHk_bgbAbDBc4JinrXww)|
+|bugcrowd university||https://github.com/bugcrowd/bugcrowd_university|
 
 
 ### Videos
